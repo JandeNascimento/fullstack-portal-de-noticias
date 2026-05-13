@@ -109,7 +109,7 @@ section header{
     object-fit: cover;
 }
 
-}
+
 
 h3{
     margin-block: 8px 4px;
@@ -130,5 +130,7 @@ aside{
         aspect-ratio: 1/1;
         object-fit: cover;
     }
+
+}
 
 }
